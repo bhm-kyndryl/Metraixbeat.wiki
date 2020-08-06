@@ -8,8 +8,6 @@ You will find some informations inside dedicated Wiki pages about this ELK daemo
 
 ### Python 3
 
-### Required packages
-
 ### System prerequisites
 
 ### Parameters.conf configuration file
