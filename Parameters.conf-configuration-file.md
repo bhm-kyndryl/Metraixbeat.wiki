@@ -1,6 +1,6 @@
 ### JSON format is matching with the Metricbeat version stored in ELKMonitoringVersion
 	Should not be changed until metraixbeat is tested for different ELK versions
-	"ELKMonitoringVersion": "7.5.2"
+	"ELKMonitoringVersion": "7.7.0"
 
 
 ### JSON format is matching with the Metricbeat version stored in ECSVersion
@@ -31,6 +31,8 @@
 ### Set variable for ELK HTTP protocol used
 	"ELKWebProtocol": "http"
 
+### Set variable for SSL certificate (ROOT CA) path to file (.pem was working for me) only if HTTPS is used. Can be concatenation of ROOT CA and INTERMEDIATE"
+	"ELKCertificate": "",
 
 ### Set variable for the ELK index name
 	ex: 'metricbeat' will create metricbeat-aix-7.5.2. Rollover should make the rest
