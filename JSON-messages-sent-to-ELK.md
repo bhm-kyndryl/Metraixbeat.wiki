@@ -1,5 +1,7 @@
 Please find here all JSON structures that are sent to ELK
 
+-- Not up-to-date / To be updated
+
 ### Static JSON generation
 	# Define Agent JSON
     "agent":{
