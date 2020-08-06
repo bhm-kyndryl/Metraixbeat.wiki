@@ -77,7 +77,7 @@
 	"DiskSampleRate": "1"
 
 
-### If different than 0, set the limit of processes that must be taken into account while checking TOP processes CPU and MEME activity
+### If different than 0, set the limit of processes that must be taken into account while checking TOP processes CPU and MEM activity
 	More the limit is high, more the daemon will use CPU
 	"TopProcesses": "10"
 
