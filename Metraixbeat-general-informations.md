@@ -9,8 +9,10 @@
 ### Fully based on Python3 
 	Tested only with 3.7 but should work with other Python3 versions
 	Only 2 dependencies to install from PIP before using it
-		requests 	(pip install requests) for handling easily and properly TCP requests
-		pingparsing (pip install pingparsing) to enable the "Ping Plotter" plugin
+		requests for handling easily and properly TCP requests
+                "/opt/bin/python3 -m pip install requests"
+		pingparsing to enable the "Ping Plotter" plugin
+                "/opt/bin/python3 -m pip install pingparsing"
 
 
 ### Few minutes for tuning Parameter.conf file and the daemon is ready to go
