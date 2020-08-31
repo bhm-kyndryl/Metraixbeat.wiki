@@ -32,7 +32,7 @@
 	"ELKWebProtocol": "http"
 
 ### Set variable for SSL certificate (ROOT CA) path to file (.pem was working for me) only if HTTPS is used. Can be concatenation of ROOT CA and INTERMEDIATE"
-	"ELKCertificate": "",
+	"ELKCertificate": ""
 
 ### Set variable for the ELK index name
 	ex: 'metricbeat' will create metricbeat-aix-7.5.2. Rollover should make the rest
