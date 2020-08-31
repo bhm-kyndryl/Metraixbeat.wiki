@@ -7,7 +7,7 @@
 
 
 ### Fully based on Python3 
-	Tested only with 3.7 but should work with other Python3 versions
+	Tested only with 3.7 and 3.8 but should work with other Python3 versions
 	Only 2 dependencies to install from PIP before using it
 		requests for handling easily and properly TCP requests
                 "/opt/bin/python3 -m pip install requests"
