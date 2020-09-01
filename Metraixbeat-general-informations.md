@@ -12,7 +12,7 @@
 		requests for handling easily and properly TCP requests
                 "/opt/bin/python3 -m pip install requests"
 		pingparsing to enable the "Ping Plotter" plugin
-                "/opt/bin/python3 -m pip install pingparsing"
+                "/opt/bin/python3 -m pip install 'pingparsing<1.0.0' "
 
 
 ### Few minutes for tuning Parameter.conf file and the daemon is ready to go
