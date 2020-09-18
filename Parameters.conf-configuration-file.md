@@ -49,12 +49,8 @@
 	"FQDN": ""
 
 
-### DC site hosting the LPAR for easy reporting
-	"HostingSite": "DataCenter 1"
-
-
-### Application name hosted by the LPAR for easy reporting
-	"LPARAppName": "Undefined Application"
+### Tags for easy keywork adding (Power hosting frame is automatically added in tag list
+	"tags": ["DataCenter 1","Application name"]
 
 
 ### Maximum historical JSON messages (queued when ELK server was down) to proceed at each script Cycle
