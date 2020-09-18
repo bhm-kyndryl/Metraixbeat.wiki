@@ -2,8 +2,8 @@
 ### What is necessary to execute this daemon ?
 	Almost nothing:
 	Required PIP packages (requests and pingparsing)
-        "/opt/bin/python3 -m pip install requests"
-        "/opt/bin/python3 -m pip install pingparsing"
+        /opt/bin/python3 -m pip install requests
+        /opt/bin/python3 -m pip install "pingparsing<1.0.0"
 	Parameters.conf file (tuned or not)
 	Log directory (that exists)
 	"/var/run/" directory for storing "metraixbeat.pid" file
