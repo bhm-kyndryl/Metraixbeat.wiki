@@ -1,7 +1,8 @@
 ### Tried to make the same than "metricbeat" LINUX daemon 
+        * Basically, can work with all JSON receiver :-)
 	* Working without modifications to ELK stack
-	* Integration into ECS native dashboards is good. No need to make rework
-	* Possible to specify multiple Elastic servers for HA
+ 	* Integration into ECS native dashboards is good. No need to make rework
+ 	* Possible to specify multiple Elastic servers for HA
 	* Queueing messages in case of Elastic servers failure
 	* Performance of the daemon is overall good without much impact on system but sample rate is lower than LINUX metricbeat... I'm not DEV and i'm alone :-)
 
