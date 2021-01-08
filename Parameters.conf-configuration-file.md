@@ -1,19 +1,25 @@
 ### JSON format is matching with the Metricbeat version stored in ELKMonitoringVersion
 	Should not be changed until metraixbeat is tested for different ELK versions
-	"ELKMonitoringVersion": "7.7.0"
+	"ELKMonitoringVersion": "7.10.0"
 
 
 ### JSON format is matching with the Metricbeat version stored in ECSVersion
 	Should not be changed until metraixbeat is tested for different ECS versions
-	"ECSVersion": "1.1.0"
+	"ECSVersion": "1.5.0"
 
 
 ### Set variable for ElasticSearch server Hostname running Metricbeat config
 	Can add multiple servers for HA
 		Exemple:
-		"ELKServers": ["server00042.example.com", "server00052.example.com", "server00050.example.com", "server00053.example.com"]
-		"ELKServers": ["server00042.example.com"]
-	"ELKServers": ["ELKServers"]
+		"ElasticServers": ["server00042.example.com", "server00052.example.com", "server00050.example.com", "server00053.example.com"]
+		"ElasticServers": ["server00042.example.com"]
+	"ElasticServers": ["ELKServers"]
+
+### Set variable for ELK TCP port
+	"ElasticPort": "9200"
+	
+	
+### You will have the same configuration items for filebeat and logstash
 
 
 ### Set variable for ELK web username
@@ -24,24 +30,25 @@
 	"ELKPassword": "elastic"
 
 
-### Set variable for ELK TCP port
-	"ELKPort": "9200"
-
-
 ### Set variable for ELK HTTP protocol used
 	"ELKWebProtocol": "http"
+	or
+	"ELKWebProtocol": "https"
 
-### Set variable for SSL certificate (ROOT CA) path to file (.pem was working for me) only if HTTPS is used. Can be concatenation of ROOT CA and INTERMEDIATE"
+
+### Set variable for SSL certificate (ROOT CA) path to file (.pem was working for me) only if HTTPS is used. Can be concatenation of ROOT CA and INTERMEDIATE
 	"ELKCertificate": ""
 
-### Set variable for the ELK index name
-	ex: 'metricbeat' will create metricbeat-aix-7.5.2. Rollover should make the rest
-	"ELKMetricIndexName": "metricbeat"
+
+### Set variable for the Metrics index name
+	ex: 'metricbeat' will create metricbeat-7.10.1. Rollover should make the rest
+	"ElasticIndexName": "metricbeat"
 
 
-### Set variable for the ELK index name 
-	ex: 'filebeat' will create filebeat-aix-7.5.2 Rollover should make the rest
-	"ELKLogIndexName": "filebeat"
+### Set variable for the Logs index name
+	ex: 'filebeat' will create filebeat-7.10.1. Rollover should make the rest
+	"ElasticIndexName": "filebeat"
+
 
 ### Adding DNS Suffix to hostname if not existing
 		Exemple:
@@ -49,13 +56,16 @@
 	"FQDN": ""
 
 
-### Tags for easy keywork adding (Power hosting frame is automatically added in tag list
-	"tags": ["DataCenter 1","Application name"]
+### Tags for easy keywork adding
+		Exemple:
+		"tags": ["DataCenter 1","Application name"]
+	"tags": [""]
+	
 
-
-### Maximum historical JSON messages (queued when ELK server was down) to proceed at each script Cycle
-	Keep this value as it is will save CPU when reprocessing
-	"ReprocessingValueAtOnce": "5"
+### Labels for easy labeling (Power hosting frame SN is automatically added in label list)
+		Exemple:
+		"labels": ["key1:value1","key2:value2","key3:value3"],
+	"labels": [""]
 
 
 ### Time to wait before making sanity checks on Filebeat tail's processes (in seconds)
@@ -76,12 +86,7 @@
 ### If different than 0, set the limit of processes that must be taken into account while checking TOP processes CPU and MEM activity
 	More the limit is high, more the daemon will use CPU
 	"TopProcesses": "10"
-
-
-### SAFETY - Time to wait before reloading a Tail process for which TargetFile has not been modified since 1 day (in minutes)
-	Need some rework but it is safe to keep this value like this
-	"TailReloadValue": "1440"
-
+	
 
 ### List of servers to be checked with PingPlotter plugin
 		Exemple:
@@ -126,12 +131,6 @@
 	Exemple for all interfaces: 		"HdiskRestricted": "all"
 	Exemple for all interfaces: 		"HdiskRestricted": "hdisk16,hdisk17,hdisk18"
 	"HdiskRestricted": "all"
-
-
-### Limit of time (in minutes) to wait before deleting historical queued JSON mesages
-	Keeping too much historical JSON messages for reprocessing is CPU costly. Need to flush !
-	"QueueingTimerLimit": "720"
-
 	
 
 ### Topic timers variables (in seconds). Time to wait before sending new metric values to ELK server
