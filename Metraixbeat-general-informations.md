@@ -5,6 +5,7 @@
  	* Possible to specify multiple Elastic servers for HA
 	* Queueing messages in case of Elastic servers failure
 	* Performance of the daemon is overall good without much impact on system but sample rate is (by default) lower than LINUX metricbeat
+        * Filebeat like plugins and custom script results easy integration
 
 
 ### Fully based on Python3 
