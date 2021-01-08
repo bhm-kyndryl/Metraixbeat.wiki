@@ -22,11 +22,11 @@
 ### You will have the same configuration items for filebeat and logstash
 
 
-### Set variable for ELK web username
+### Set variable for ELK username
 	"ELKUsername": "elastic"
 
 
-### Set variable for ELK web password
+### Set variable for ELK password
 	"ELKPassword": "elastic"
 
 
@@ -41,13 +41,13 @@
 
 
 ### Set variable for the Metrics index name
-	ex: 'metricbeat' will create metricbeat-7.10.1. Rollover should make the rest
+	ex: 'metricbeat' will create metricbeat-7.10.1. Write alias should make the rest if configured
 	"ElasticIndexName": "metricbeat"
 
 
 ### Set variable for the Logs index name
-	ex: 'filebeat' will create filebeat-7.10.1. Rollover should make the rest
-	"ElasticIndexName": "filebeat"
+	ex: 'filebeat' will create filebeat-7.10.1. Write alias should make the rest if configured
+	"FilebeatIndexName": "filebeat"
 
 
 ### Adding DNS Suffix to hostname if not existing
@@ -66,6 +66,10 @@
 		Exemple:
 		"labels": ["key1:value1","key2:value2","key3:value3"],
 	"labels": [""]
+	
+	
+### Maximum number of JSON messages to queue before sending JSON Bulk message. 
+	"BulkMaxSize": "10"
 
 
 ### Time to wait before making sanity checks on Filebeat tail's processes (in seconds)
