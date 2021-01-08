@@ -9,12 +9,12 @@
 
 ### Fully based on Python3 
 	Tested only with 3.7 and 3.8 but should work with other Python3 versions
+	Compatible with AIX5.3/6.1/7.1/7.2 as soon as Python 3.8 is installed
 	Only 2 dependencies to install from PIP before using it
 		requests for handling easily and properly TCP requests
                 "/opt/bin/python3 -m pip install requests"
 		pingparsing to use the "Ping Plotter" plugin
                 "/opt/bin/python3 -m pip install 'pingparsing<1.0.0' "
-	Compatible with AIX5.3/6.1/7.1/7.2 as soon as Python 3.8 is installed
 
 
 ### Few minutes for tuning Parameter.conf file and the daemon is ready to go
