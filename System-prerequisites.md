@@ -9,7 +9,7 @@
 	"/var/run/" directory for storing "metraixbeat.pid" file
 
 ### AIX version supported
-	I tested it with AIX 6.1 and 7.1.
+	I tested it with AIX 5.3, 6.1 and 7.1.
 	HPMSTAT metricset is only working with AIX 7.1
 	Not tested AIX 7.2. If somebody can tell me !
 	
