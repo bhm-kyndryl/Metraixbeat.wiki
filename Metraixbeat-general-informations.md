@@ -14,6 +14,7 @@
                 "/opt/bin/python3 -m pip install requests"
 		pingparsing to use the "Ping Plotter" plugin
                 "/opt/bin/python3 -m pip install 'pingparsing<1.0.0' "
+	Compatible with AIX5.3/6.1/7.1/7.2 as soon as Python 3.8 is installed
 
 
 ### Few minutes for tuning Parameter.conf file and the daemon is ready to go
