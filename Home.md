@@ -15,11 +15,3 @@ You will find some informations inside dedicated Wiki pages about this ELK daemo
 ### Filebeat like configuration file
 
 ### Custom script configuration file
-
-### Log files
-
-### Performance impact
-
-### Advanced monitoring
-
-### JSON messages sent to ELK
