@@ -1,16 +1,33 @@
+### Major update done in January 2021 !
+    Metraixbeat has been improved and tested with ELK 7.10.1
+	Please find main improvements
+	* JSON: Labels and Tags added
+	* Filebeat: Multiline separator (JAVA stack by example) and more dynamic conversions in Target File name implemented
+	* AIX: Error logs (errpt) plugin that sends each alerts to Filebeat index
+	* Network: Bulking messages, different output for Metricbeat, Filebeat and Logstash
+	* Tested on AIX 5.3, 6.1, 7.1 and 7.2
+	* Bug corrections and AIX/Linux/Windows harmonization for common dashboards (ECS standards)
+	
+
+### Command line to execute (as root)
+	Usage:
+	metraixbeat -c <Parameters.conf file path> -l <Logs directory path>
+	
+	My config:
+	/opt/bin/python3 /opt/freeware/sbin/metraixbeat -c /etc/metraixbeat/Parameters.conf -l /var/adm/ras/metraixbeat/
+
 ### Tried to make the same than "metricbeat" LINUX daemon 
     * But basically, can work with all JSON receiver :-)
 	* Working without modifications to ELK stack
  	* Respect of ECS standards
- 	* Possible to specify multiple Elastic servers for HA
-	* Queueing messages in case of Elastic servers failure
+ 	* Possible to specify multiple Elastic servers for Load Balance + Queueing in case of full failure
 	* Performance of the daemon is overall good without much impact on system but sample rate is (by default) lower than LINUX metricbeat
-        * Filebeat like plugins and custom script results easy integration
+    * Filebeat like plugins and custom script results easy integration
 
 
 ### Fully based on Python3 
 	Tested only with 3.7 and 3.8 but should work with other Python3 versions
-	Compatible with AIX5.3/6.1/7.1/7.2 ( that's to say Python 3.x is installed)
+	Compatible with AIX 5.3/6.1/7.1/7.2 ( that's to say Python 3.x is installed)
 	Only 2 dependencies to install from PIP before using it
 		requests for handling easily and properly TCP requests
                 "/opt/bin/python3 -m pip install requests"
@@ -19,7 +36,7 @@
 
 
 ### Few minutes for tuning Parameter.conf file and the daemon is ready to go
-	See project readme files for all parameters that can be adjusted in "Parameters.conf" file
+	See project readme file for all parameters that can be adjusted in "Parameters.conf" file
 	
 	
 ### Adding more metrics for AIX for fine monitoring ! (See project dashboards screenshot folder)
@@ -28,8 +45,8 @@
 	Added metrics for hypervisor, memory and CPU (A lot...)
 	
 	
-### Developped AIX/VIOS and Infrastructure Dashboards
-    Will provide Capacity Planing Dashboards soon 
+### Developped common AIX/LINUX/WINDOWS and AIX specific Infrastructure Dashboards
+    Will provide "Capacity Planing" and "Hot Points" Dashboards soon 
   
   
 ### Added some filebeat functionality inside this metraixbeat daemon
