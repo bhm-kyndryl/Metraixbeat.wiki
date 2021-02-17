@@ -1,6 +1,6 @@
 ### JSON format is matching with the Metricbeat version stored in ELKMonitoringVersion
 	Should not be changed until metraixbeat is tested for different ELK versions
-	"ELKMonitoringVersion": "7.10.0"
+	"ELKMonitoringVersion": "7.10.1"
 
 
 ### JSON format is matching with the Metricbeat version stored in ECSVersion
@@ -49,6 +49,9 @@
 	ex: 'filebeat' will create filebeat-7.10.1. Write alias should make the rest if configured
 	"FilebeatIndexName": "filebeat"
 
+### Request to bypass the proxy configured in OS (http_proxy and https_proxy vars)
+	"yes" will bypass all proxies configured on OS side
+	"no"  will keep proxies configured on OS side enabled
 
 ### Adding DNS Suffix to hostname if not existing
 		Exemple:
@@ -119,21 +122,21 @@
 
 
 ### Limit the number of monitored network adapters to the given list. Sort and separate them by comma
-	Exemple for all interfaces: 		"EntRestricted": "all"
-	Exemple for all ent interfaces: 		"EntRestricted": "ent16,ent17,ent18"
-	Exemple for all en  interfaces: 		"EntRestricted": "en16,en17,en18"
+	Exemple for all interfaces: 		"EntRestricted": "all" (all adapters are monitored)
+	Exemple for all ent interfaces: 		"EntRestricted": "ent16,ent17,ent18" (only specified adapters are monitored)
+	Exemple for all en  interfaces: 		"EntRestricted": "en16,en17,en18" (only specified adapters are monitored)
 	"EntRestricted": "all"
 
 
 ### Limit the number of monitored fiber channel adapters to the given list. Sort and separate them by comma
-	Exemple for all interfaces: 		"FcsRestricted": "all"
-	Exemple for all interfaces: 		"FcsRestricted": "fcs16,fcs17,fcs18"
+	Exemple for all interfaces: 		"FcsRestricted": "all" (all adapters are monitored)
+	Exemple for all interfaces: 		"FcsRestricted": "fcs16,fcs17,fcs18" (only specified adapters are monitored)
 	"FcsRestricted": "all"
 
 
 ### Limit the number of monitored HDISK devices to the given list. Sort and separate them by comma
-	Exemple for all interfaces: 		"HdiskRestricted": "all"
-	Exemple for all interfaces: 		"HdiskRestricted": "hdisk16,hdisk17,hdisk18"
+	Exemple for all interfaces: 		"HdiskRestricted": "all" (all disks are monitored)
+	Exemple for all interfaces: 		"HdiskRestricted": "hdisk16,hdisk17,hdisk18" (only specified adapters are monitored)
 	"HdiskRestricted": "all"
 	
 
